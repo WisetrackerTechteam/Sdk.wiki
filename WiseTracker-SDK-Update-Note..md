@@ -1,2 +1,5 @@
+와이즈트래커 SDK 업데이트 정보입니다. 
 
-WiseTracker SDK Release Note.
+# 주간순수방문자 측정항목 추가 ( 월~일요일 기준 사용 ) 
+- Android SDK 21.2.35 
+- Ios SDK 21.2.35
